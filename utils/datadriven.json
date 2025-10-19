@@ -1,0 +1,28 @@
+[
+    {
+          "name" : "siva",
+   "username" :"kumarsivab22@gmail.com",
+ "password" : "Siva12345",
+"productname": "iphone 13 pro",
+"invaliduserpassword" : "kumar123",
+"url" : "https://rahulshettyacademy.com/client"
+    },
+    {
+          "name" : "kumar",
+   "username" :"kumarsivab22@gmail.com",
+ "password" : "Siva12345",
+"productname": "ZARA COAT 3",
+"invaliduserpassword" : "kumar123",
+"url" : "https://rahulshettyacademy.com/client"
+    },
+
+    {
+        "name" : "yadav",
+   "username" :"kumarsivab22@gmail.com",
+ "password" : "Siva12345",
+"productname": "ADIDAS ORIGINAL",
+"invaliduserpassword" : "kumar123",
+"url" : "https://rahulshettyacademy.com/client"
+    }
+
+]
